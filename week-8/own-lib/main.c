@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include "prototypes.h" // as our lib is local, not a system lib, we use "" instead of <>
+#include "prototypes.h" // as our lib is local, not a system one, we use "" instead of <>
 
 int main(void) {
 

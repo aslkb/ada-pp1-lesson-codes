@@ -13,7 +13,7 @@ int main(){
     char name[] = "Smith";
     char student[20];
     strcopy_new(name, student);
-    
+
     // strcopy - for copying value from one variable to another
     char source[] = "C Programming";
     char destination[20];

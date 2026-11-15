@@ -7,6 +7,8 @@
 
 #define STATS_H
 
+// these two lines above (and #endif) is automatically writen ones
+
 #define MAX_SCORES 10
 
 void print_scores(int a[], int n);

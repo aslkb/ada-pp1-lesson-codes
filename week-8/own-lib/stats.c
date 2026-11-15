@@ -2,7 +2,7 @@
 // defined at prototypes.h
 
 // it is like making func prototype and then somewhere in code write its logic
-// see week-4/func-prototype.c 
+// see week-4/func-prototype.c
 
 #include <stdio.h>
 
