@@ -47,7 +47,7 @@ int main(){
     // what if i have many objects? 
     Student friends[3] =
     {
-        {"Davud", 352, 3.5, {4,1,2000}},
+        {"Davud", 352, 3.5, {25,1,2000}},
         {"Kamal", 757, 2.7, {18,5,2000}},
         {"Ughur", 193, 2.9, {28,2,2000}},
     };
